@@ -1,13 +1,12 @@
-.github/workflows/pipeline.yml
-
-
 name: Wellness Tourism MLOps pipeline
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
+jobs:
 jobs:
   register-dataset:
     runs-on: ubuntu-latest
